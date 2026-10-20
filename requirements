@@ -1,1 +1,8 @@
-
+networkx
+numpy
+pandas
+scikit-learn
+streamlit
+plotly
+joblib
+pytest
