@@ -1,8 +1,5 @@
-networkx
-numpy
 pandas
+numpy
 scikit-learn
-streamlit
-plotly
-joblib
-pytest
+matplotlib
+seaborn
