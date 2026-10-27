@@ -1,1 +1,8 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
 
+df = pd.read_csv("social_media_addiction_mental_wellbeing.csv")
+
+print(df.head())
