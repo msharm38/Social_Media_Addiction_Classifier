@@ -8,17 +8,17 @@ FIGURES_DIR = ROOT / "results" / "figures"
 TARGET = "data_usage_hours"
 
 NUMERICAL_FEATURES = [
-    "age",
-    "number_of_platforms_used",
-    "number_of_posts_week",
+    "Age",
+    "Platforms_Used_Count",
+    "Posts_Per_Week",
 ]
 
 CATEGORICAL_FEATURES = [
-    "gender",
-    "occupation",
-    "relationship_status",
-    "primary_platform",
-    "late_night_usage",
+    "Gender",
+    "Occupation",
+    "Relationship_Status",
+    "Primary_Platform",
+    "Late_Night_Usage",
 ]
 
 # ---- Buckets ----
@@ -36,7 +36,7 @@ CUTOFFS = [3.0, 5.0, 7.0]
 CUTOFF_SETS_TO_COMPARE = {
     "Strict (2/4/6)": [2.0, 4.0, 6.0],
     "Default (3/5/7)": [3.0, 5.0, 7.0],
-    "Lenient (4/6/8)": [4.0, 6.0, 8.0],
+    "Normal (4/6/8)": [4.0, 6.0, 8.0],
     "Wide (2.5/5/7.5)": [2.5, 5.0, 7.5],
 }
 
